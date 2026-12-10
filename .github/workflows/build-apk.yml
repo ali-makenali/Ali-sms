@@ -1,32 +1,39 @@
-name: Build Android APK
+name: Build APK
+
 on:
   push:
-    branches: [ "main" ]
+    branches: [ main ]
   pull_request:
-    branches: [ "main" ]
-  workflow_dispatch:
-   jobs: permissions
-  contents: read
+    branches: [ main ]
+  workflow_dispatch: # این خط به شما اجازه می‌دهد اجرا را دستی هم شروع کنید
+
+jobs:
   build:
     runs-on: ubuntu-latest
-steps:
+
+    steps:
     - name: Checkout repository
       uses: actions/checkout@v4
+      with:
+        # استفاده از SHA برای جلوگیری از خطای عدم وجود Ref
+        ref: ${{ github.sha }} 
+
     - name: Set up JDK 17
       uses: actions/setup-java@v4
       with:
         java-version: '17'
         distribution: 'temurin'
+
     - name: Setup Gradle
       uses: gradle/actions/setup-gradle@v4
-    - name: Accept Android SDK Licenses       
-      run: yes | sdkmanager --licenses || true
-د  - name: Build Debug APK
-   concurrency:
-      run: ./gradlew
-      app: assembleDebug --stacktrace
-  - name: Upload APK
-    uses: actions/upload-artifact@v4
-    with:
-    name: debug-apk
-    path: app/build/outputs/apk/debug/app-debug.apk
+
+    # این مرحله امکان ساخت APK را فراهم می‌کند
+    - name: Build Debug APK
+      run: ./gradlew :app:assembleDebug --stacktrace
+
+    - name: Upload APK
+      uses: actions/upload-artifact@v4
+      with:
+        name: debug-apk
+        # مسیر خروجی فایل APK
+        path: app/build/outputs/apk/debug/app-debug.apk
