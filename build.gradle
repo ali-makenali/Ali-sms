@@ -1,3 +1,1 @@
-compile build file '/home/runner/work/Ali-sms/Ali-sms/build.gradle'
-input: '-on:' @ line 10, column 12.
-runs-on: ubuntu-latest
+gradle wrapper --gradle-version 8.7
