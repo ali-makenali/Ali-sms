@@ -11,16 +11,11 @@ jobs:
     runs-on: ubuntu-latest
 
     steps:
-    # ۱. این بخش را دقیقاً به این شکل اصلاح کنید
     - name: Checkout repository
       uses: actions/checkout@v4
       with:
-        # استفاده از SHA به جای ارجاع موقت
         ref: ${{ github.sha }}
-        # اختیاری: برای اطمینان از دریافت تاریخچه کامل در صورت نیاز
         fetch-depth: 1 
-
-    # ۲. بقیه مراحل بیلد شما...
     - name: Set up JDK 17
       uses: actions/setup-java@v4
       with:
