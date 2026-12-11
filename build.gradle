@@ -10,7 +10,6 @@ dependencies {
 classpath 'com.android.tools.build:gradle:8.x.x'
 }
 }
-‌
 allprojects {
 repositories {
 google()
