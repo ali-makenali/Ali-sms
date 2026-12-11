@@ -1,4 +1,5 @@
-
+gradle
+include ':app'
 pluginManagement {
     repositories {
         google() // این خط باید وجود داشته باشد
