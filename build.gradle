@@ -1,4 +1,19 @@
-plugins {
-    id("com.android.application") version "8.7.3" apply true 
-    id("org.jetbrains.kotlin.android") version "2.0.21" apply false
+gradle
+// این فایل در پوشه اصلی قرار دارد
+buildscript {
+repositories {
+google()
+mavenCentral()
+}
+dependencies {
+// نسخه پلاگین اندروید اینجا قرار می‌گیرد
+classpath 'com.android.tools.build:gradle:8.x.x'
+}
+}
+‌
+allprojects {
+repositories {
+google()
+mavenCentral()
+}
 }
