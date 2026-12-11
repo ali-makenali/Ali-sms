@@ -7,7 +7,7 @@ mavenCentral()
 }
 dependencies {
 // نسخه پلاگین اندروید اینجا قرار می‌گیرد
-classpath 'com.android.tools.build:gradle:8.x.x'
+classpath 'com.android.tools.build:gradle:8.5.0'
 }
 }
 allprojects {
