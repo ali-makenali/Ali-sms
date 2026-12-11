@@ -1,35 +1,16 @@
-# Gradle files
-.gradle/
-build/
-.kotlin/
-
-# Local configuration file (sdk path, etc)
-local.properties
-
-# Log/OS Files
-*.log
-
-# Android Studio generated files and folders
-captures/
-.externalNativeBuild/
-.cxx/
-*.aab
-*.apk
-output-metadata.json
-
-# IntelliJ
-*.iml
-.idea/
-misc.xml
-deploymentTargetDropDown.xml
-render.experimental.xml
-
-# Keystore files
-*.jks
-*.keystore
-
-# Google Services (e.g. APIs or Firebase)
-google-services.json
-
-# Android Profiling
-*.hprof
+gradle
+// این فایل حتماً باید داخل پوشه app باشد
+plugins {
+id 'com.android.application'
+}
+‌
+android {
+compileSdkVersion 34 // حتماً این خط را اینجا بنویس
+‌
+defaultConfig {
+applicationId "com.example.alisms"
+minSdkVersion 21
+targetSdkVersion 34
+// ...
+}
+}
