@@ -1,16 +1,16 @@
-plugins {
-id 'com.android.application'
-id 'org.jetbrains.kotlin.android'
-}
+gradle
 android {
-namespace 'com.example.smsforwarder'
-compileSdk 34
+// این همان چیزی است که پروژه به آن نیاز دارد:
+compileSdkVersion 34  // یا هر نسخه‌ای که مد نظرت است، مثلاً 33 یا 34
+‌
 defaultConfig {
-applicationId "com.example.smsforwarder"
-minSdk 26 // Android 8.0 Oreo or higher
-targetSdk 34
+applicationId "com.example.ali_sms" // شناسه اپلیکیشن تو
+minSdkVersion 21      // حداقل نسخه اندروید برای نصب
+targetSdkVersion 34  // نسخه‌ای که اپلیکیشن برای آن هدف‌گذاری شده
 versionCode 1
 versionName "1.0"
+}
+}
 testInstrumentationRunner "androidx.test.runner.AndroidJUnitRunner"
 }
 buildTypes {
