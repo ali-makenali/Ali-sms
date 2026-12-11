@@ -32,7 +32,7 @@ jobs:
       - name: Upload APK
         uses: actions/upload-artifact@v4
         with:
-          name: app-debug
+          name: app-ali-sms
           path: app/build/outputs/apk/debug/*.apk
-          distributionUr:  https://services.gradle.org/distributions/gradle-8.9-all.zip
+          distributionUr: https://services.gradle.org/distributions/gradle-8.9-all.zip
   
