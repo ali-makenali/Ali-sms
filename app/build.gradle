@@ -18,8 +18,8 @@ proguardFiles getDefaultProguardFile('proguard-android-optimize.txt'), 'proguard
 }
 }
 compileOptions {
-sourceCompatibility Java Version.VERSION_1_8
-targetCompatibility Java Version.VERSION_1_8
+sourceCompatibility Java.VERSION_1_8
+targetCompatibility Java.VERSION_1_8
 }
 kotlinOptions {
 jvmTarget  '1.8'
