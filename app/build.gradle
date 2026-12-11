@@ -1,12 +1,10 @@
 gradle
 android {
-// این همان چیزی است که پروژه به آن نیاز دارد:
-compileSdkVersion 34  // یا هر نسخه‌ای که مد نظرت است، مثلاً 33 یا 34
-‌
+compileSdkVersion 34
 defaultConfig {
-applicationId "com.example.ali_sms" // شناسه اپلیکیشن تو
-minSdkVersion 21      // حداقل نسخه اندروید برای نصب
-targetSdkVersion 34  // نسخه‌ای که اپلیکیشن برای آن هدف‌گذاری شده
+applicationId 
+minSdkVersion 21    
+targetSdkVersion 34 
 versionCode 1
 versionName "1.0"
 }
@@ -15,7 +13,7 @@ testInstrumentationRunner "androidx.test.runner.AndroidJUnitRunner"
 }
 buildTypes {
 release {
-minifyEnabled false
+minifyEnabled true 
 proguardFiles getDefaultProguardFile('proguard-android-optimize.txt'), 'proguard-rules.pro'
 }
 }
@@ -26,7 +24,7 @@ targetCompatibility JavaVersion.VERSION_1_8
 kotlinOptions {
 jvmTarget = '1.8'
 }
-// برای نمایش گرافیکی ساده
+
 buildFeatures {
 viewBinding true
 }
