@@ -34,4 +34,5 @@ jobs:
         with:
           name: app-debug
           path: app/build/outputs/apk/debug/*.apk
-           distributionUrl=https://services.gradle.org/distributions/gradle-8.9-all.zip
+          distributionUr:  https://services.gradle.org/distributions/gradle-8.9-all.zip
+  
