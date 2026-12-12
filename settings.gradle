@@ -13,6 +13,5 @@ google()
 mavenCentral()
 }
 }
-‌
 rootProject.name = "Ali-sms"
 include ':app'
