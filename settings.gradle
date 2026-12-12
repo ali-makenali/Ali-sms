@@ -1,9 +1,18 @@
-pluginManagement
-{
-  repositories
-  ngoogle()
-  nmavenCentral()
-  ngradlePluginPortal()
+pluginManagement {
+    repositories {
+        google()
+        mavenCentral()
+        gradlePluginPortal()
+    }
 }
-buildscript of root project ali-sms
-include : app
+
+dependencyResolutionManagement {
+    repositoriesMode.set(RepositoriesMode.FAIL_ON_PROJECT_REPOS)
+    repositories {
+        google()
+        mavenCentral()
+    }
+}
+
+rootProject.name = "Ali-sms"
+include ':app'
