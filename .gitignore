@@ -1,11 +1,10 @@
 gradle
-// این فایل حتماً باید داخل پوشه app باشد
 plugins {
 id 'com.android.application'
 }
 ‌
 android {
-compileSdkVersion 34 // حتماً این خط را اینجا بنویس
+compileSdkVersion 34 //
 ‌
 defaultConfig {
 applicationId "com.example.alisms"
