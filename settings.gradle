@@ -5,7 +5,7 @@ google https//docs.gradle.org/9.9.3/userguide/plugins.html#sec:plugin_management
 mavenCentral()
 gradlePluginPortal()
 dependencyResolutionManagement 
-repositoriesModeset (PROJECT_REPOS)
+repositoriesModeset (PROJECT REPOS)
 repositories 
 google()
 mavenCentral()
