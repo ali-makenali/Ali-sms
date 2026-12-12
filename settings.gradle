@@ -1,5 +1,5 @@
 gradle
-plugin Management 
+plugin Management --scan
 repositories 
 google https//docs.gradle.org/9.9.3/userguide/plugins.html#sec:plugin_management
 mavenCentral()
