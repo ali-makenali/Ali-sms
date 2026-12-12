@@ -9,5 +9,5 @@ repositoriesModeset (FAIL_ON_PROJECT_REPOS)
 repositories 
 google()
 mavenCentral()
-rootProjectname (Ali-sms)
-include (org gradle initialization DefaultSettings).
+rootProjectname (ali-sms)
+include (org gradle initialization Settings).
