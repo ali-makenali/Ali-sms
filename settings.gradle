@@ -1,17 +1,13 @@
 gradle
-pluginManagement {
-repositories {
-google()
+pluginManagement 
+repositories 
+google https://docs.gradle.org/9.9.3/userguide/plugins.html#sec:plugin_management
 mavenCentral()
 gradlePluginPortal()
-}
-}
-dependencyResolutionManagement {
+dependencyResolutionManagement 
 repositoriesMode:set (FAIL_ON_PROJECT_REPOS)
-repositories {
+repositories 
 google()
 mavenCentral()
-}
-}
 rootProjectname : "Ali-sms"
 include ':ali-sms'
