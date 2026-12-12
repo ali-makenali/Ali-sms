@@ -1,4 +1,4 @@
 pluginManagement
 '{\nrepositories\ngoogle()\nmavenCentral()\ngradlePluginPortal()\n}\n}'
-rootProject.name = "Ali-sms"
+buildscript of root project 'Ali-sms
 include ':app'
