@@ -5,9 +5,9 @@ google https//docs.gradle.org/9.9.3/userguide/plugins.html#sec:plugin_management
 mavenCentral()
 gradlePluginPortal()
 dependencyResolutionManagement 
-repositoriesModeset (FAIL_ON_PROJECT_REPOS)
+repositoriesModeset (PROJECT_REPOS)
 repositories 
 google()
 mavenCentral()
 rootProjectname (ali-sms)
-include (org gradle initialization Settings).
+include (org gradle initialization).
