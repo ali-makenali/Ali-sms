@@ -1,13 +1,10 @@
-gradle
-plugin Management --scan
-repositories 
-google https//docs.gradle.org/9.9.3/userguide/plugins.html#sec:plugin_management
-mavenCentral()
-gradlePluginPortal()
-dependencyResolutionManagement ()
-repositoriesModeset()
-repositories ()
-google()
-mavenCentral()
-rootProjectname (ali-sms)
-include ()
+plugins {                                                                   
+    id 'org.gradle.toolchains.foojay-resolver-convention' version '1.0.0'   
+}
+
+rootProject.ali-sms = 'running-tutorial-groovy'                                
+
+include('app')                                                              
+include('lib')
+
+includeBuild('gradle/license-plugin')
