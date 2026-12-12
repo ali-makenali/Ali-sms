@@ -10,4 +10,4 @@ repositories
 google()
 mavenCentral()
 rootProjectname (Ali-sms)
-include (ali-sms)
+include (org gradle initialization DefaultSettings).
