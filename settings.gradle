@@ -1,4 +1,4 @@
 pluginManagement
-'{\nrepositories\ngoogle()\nmavenCentral()\ngradlePluginPortal()\n}\n}'
-buildscript of root project 'Ali-sms
-include ':app'
+{\nrepositories\ngoogle()\nmavenCentral()\ngradlePluginPortal()\n}\n}
+buildscript of root project Ali-sms
+include :app
