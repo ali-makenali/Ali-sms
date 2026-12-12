@@ -1,10 +1,7 @@
 plugins {                                                                   
     id 'org.gradle.toolchains.foojay-resolver-convention' version '1.0.0'   
 }
-
-rootProject.ali-sms = 'running-tutorial-groovy'                                
-
+rootProject.name.ali-sms = 'running-tutorial-groovy'                                
 include('app')                                                              
 include('lib')
-
 includeBuild('gradle/license-plugin')
