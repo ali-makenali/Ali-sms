@@ -1,5 +1,4 @@
 plugins {
-gradle
 buildscript{
 repositories {
         google()
