@@ -1,4 +1,5 @@
 name: Android CI
+
 on:
   push:
     branches: [ main, master ]
@@ -17,6 +18,7 @@ jobs:
     name: Build & Test
     runs-on: ubuntu-latest
     timeout-minutes: 30
+
     steps:
       - name: Checkout
         uses: actions/checkout@a5ac7e51b41094c92402da3b24376905380afc29
@@ -47,7 +49,7 @@ jobs:
 
       - name: Upload debug APK
         if: success()
-        uses: actions/upload-artifact@ea165844305e4b11d771d9cf5d8d1b1a5d991f5a
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4.6.2
         with:
           name: app-debug
           path: app/build/outputs/apk/debug/*.apk
