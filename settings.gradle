@@ -13,5 +13,5 @@ google()
 mavenCentral()
 }
 }
-rootProject.name : "Ali-sms"
+rootProjectname : "Ali-sms"
 include ':ali-sms'
