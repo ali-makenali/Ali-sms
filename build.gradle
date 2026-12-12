@@ -1,18 +1,6 @@
 gradle
-// این فایل در پوشه اصلی قرار دارد
 buildscript {
-repositories {
-google()
-mavenCentral()
-}
 dependencies {
-// نسخه پلاگین اندروید اینجا قرار می‌گیرد
 classpath 'com.android.tools.build:gradle:8.5.0'
-}
-}
-allprojects {
-repositories {
-google()
-mavenCentral()
 }
 }
