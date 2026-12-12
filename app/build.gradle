@@ -1,3 +1,8 @@
+plugins {
+    id 'com.android.application'
+    // اگر از Kotlin استفاده می‌کنی:
+    // id 'org.jetbrains.kotlin.android'
+}
 android {
     namespace 'com.example.ali-sms'
     compileSdk 34
