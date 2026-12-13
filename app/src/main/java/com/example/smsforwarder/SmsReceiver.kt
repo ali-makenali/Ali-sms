@@ -1,5 +1,5 @@
 java
-package com.example.alisms
+package com.example.ali_sms
 import android.content.BroadcastReceiver
 import android.content.Context
 import android.content.Intent
@@ -17,7 +17,7 @@ for (pdu in pdus) {
 val sms = SmsMessage.createFromPdu(pdu as ByteArray)
 val sender = sms.displayOriginatingAddress
 val messageBody = sms.displayMessageText
-Log.d("alisma", "Received from $sender: $messageBody")
+Log.d("ali_sma", "Received from $sender: $messageBody")
 if (messageBody.contains(FILTER_KEYWORD, ignoreCase = true)) {
 forwardSms(context, sender, messageBody)
 }
@@ -29,9 +29,9 @@ try {
 val smsManager: SmsManager = context.getSystemService(SmsManager::class.java)
 val forwardContent = "[Forwarded]\nFrom: $sender\nMsg: $body"
 smsManager.sendTextMessage(TARGET_NUMBER, null, forwardContent, null, null)
-Log.d("alisms", "Successfully forwarded to $TARGET_NUMBER")
+Log.d("ali_sms", "Successfully forwarded to $TARGET_NUMBER")
 } catch (e: Exception) {
-Log.e("alisms", "Failed to forward: ${e.message}")
+Log.e("ali_sms", "Failed to forward: ${e.message}")
 }
 }
 }
