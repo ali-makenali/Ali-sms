@@ -3,11 +3,11 @@ plugins {
 }
 
 android {
-    namespace 'com.example.ali_sms'
+    namespace 'com.example.alisms'
     compileSdk 34
 
     defaultConfig {
-        applicationId "com.example.ali_sms"
+        applicationId "com.example.alisms"
         minSdk 21
         targetSdk 34
         versionCode 1
