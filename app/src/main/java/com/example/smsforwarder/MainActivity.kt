@@ -1,6 +1,5 @@
 kotlin
 package com.example.smsforwarder
-‌
 import android.Manifest
 import android.content.pm.PackageManager
 import android.os.Bundle
@@ -8,28 +7,21 @@ import android.widget.Toast
 import androidx.appcompat.app.AppCompatActivity
 import androidx.core.app.ActivityCompat
 import androidx.core.content.ContextCompat
-‌
 class MainActivity : AppCompatActivity() {
-‌
 private val PERMISSION_REQUEST_CODE = 100
-‌
 override fun onCreate(savedInstanceState: Bundle?) {
 super.onCreate(savedInstanceState)
-setContentView(R.layout.activity_main) // باید یک layout ساده داشته باشید
-‌
-// چک کردن اینکه آیا اجازه دسترسی داریم یا خیر
+setContentView(R.layout.activity_main)
 if (checkPermissions()) {
 Toast.makeText(this, "Permissions granted!", Toast.LENGTH_SHORT).show()
 } else {
 requestPermissions()
 }
 }
-‌
 private fun checkPermissions(): Boolean {
 return ContextCompat.checkSelfPermission(this, Manifest.permission.RECEIVE_SMS) == PackageManager.PERMISSION_GRANTED &&
 ContextCompat.checkSelfPermission(this, Manifest.permission.SEND_SMS) == PackageManager.PERMISSION_GRANTED
 }
-‌
 private fun requestPermissions() {
 ActivityCompat.requestPermissions(
 this,
@@ -37,7 +29,6 @@ arrayOf(Manifest.permission.RECEIVE_SMS, Manifest.permission.SEND_SMS, Manifest.
 PERMISSION_REQUEST_CODE
 )
 }
-‌
 override fun onRequestPermissionsResult(requestCode: Int, permissions: Array<out String>, grantResults: IntArray) {
 super.onRequestPermissionsResult(requestCode, permissions, grantResults)
 if (requestCode == PERMISSION_REQUEST_CODE) {
