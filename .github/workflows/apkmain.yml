@@ -11,7 +11,6 @@ build:
 runs-on: ubuntu-latest
 steps:
 - name: Checkout repository actions/checkout@v5
-- name: setup JDK 17 actions/setup-java@v4 java-version:'17' distribution: 'temurin'
 - name: grant execute permission for gradlew
   run: chmod +x gradlew
 - name: Accept Android SDK licenses
